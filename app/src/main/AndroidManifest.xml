@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <uses-permission android:name="android.permission.INTERNET"/>
+
+    <application
+        android:allowBackup="true"
+        android:label="ShaleNammaPride"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.ShaleNammaPride">
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+
+        </activity>
+
+        <!-- Daily Meal -->
+        <activity
+            android:name=".DailyMealActivity"
+            android:exported="false" />
+
+        <!-- Facility Tour -->
+        <activity
+            android:name=".FacilityTourActivity"
+            android:exported="false" />
+
+        <!-- Student Stars -->
+        <activity
+            android:name=".StudentStarsActivity"
+            android:exported="false" />
+
+        <!-- Feedback -->
+        <activity
+            android:name=".FeedbackActivity"
+            android:exported="false" />
+
+    </application>
+
+</manifest>
